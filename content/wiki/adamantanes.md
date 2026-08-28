@@ -34,18 +34,17 @@ tivity for the noradrenergic system
   - Plasma prolactin levels were measured in eight of the 11 subjects, and there was a significant decrease in these levels for the group. Presumably these effects are due to amantadine's properties as a dopamine agonist and suggest a possible use of amantadine in the treatment of neuroleptic-induced galactorrhea. 
 
 Summary:
-```
+
 | Domain                   | Evidence Level                   | Key Finding                                                                                       |
 | ------------------------ | -------------------------------- | ------------------------------------------------------------------------------------------------- |
 | **Depression (FST)**     | Strong preclinical               | Consistent anti-immobility in rats and mice                                                       |
 | **Anhedonia (CUMS)**     | Moderate preclinical             | Reversed sucrose preference deficit; improved cognition                                           |
 | **Anxiety**              | Moderate preclinical             | Anxiolytic-like in EPM/LDB in mice                                                                |
 | **ADHD**                 | Moderate clinical                | RCT showed non-inferiority to methylphenidate; large retrospective cohort supports adjunctive use |
-```
 
 
-Summary about depression models::
-```
+Summary about depression models:
+
 | Model                                                    | Species | Dose                       | Finding                                                                                                                                                          |
 | -------------------------------------------------------- | ------- | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Forced Swim Test (FST)**                               | Rat     | 20 mg/kg i.p.              | ↓ immobility time (antidepressant-like)                                                                                                                          |
@@ -53,7 +52,6 @@ Summary about depression models::
 | **Chronic Unpredictable Mild Stress (CUMS)** — anhedonia | Rat     | 25 mg/kg oral, 20 days     | Reversed sucrose preference deficit (anhedonia), improved Morris water maze performance, prevented body weight loss, and restored hippocampal PSD-95 expression  |
 | **Reserpine syndrome**                                   | Rat     | 40–80 mg/kg i.p.           | Reversed catalepsy and hypoactivity                                                                                                                              |
 | **Traumatic Brain Injury–induced depression**            | Rat     | 45–135 mg/kg i.p., 28 days | ↑ sucrose preference, ↓ FST immobility                                                                                                                           |
-```
 
 ## Bromantane
 - [Treatment of asthenic disorders in patients with psychoautonomic syndrome: results of a multicenter study on efficacy and safety of ladasten](https://pubmed.ncbi.nlm.nih.gov/21322821/)
