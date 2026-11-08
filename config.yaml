@@ -43,3 +43,14 @@ outputs:
     - json
   page:
     - html
+
+taxonomies:
+  tag: tags
+
+# Serve the top-level images/ folder at /images/ (keeps editor previews working).
+module:
+  mounts:
+    - source: static
+      target: static
+    - source: images
+      target: static/images

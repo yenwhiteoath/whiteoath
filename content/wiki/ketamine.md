@@ -19,7 +19,7 @@ In any case people should dive in without expectations, start small and decide o
 [Brief Primers on the Neuroscience of Psychedelics 4: The NMDA Antagonists](https://alieninsect.substack.com/p/brief-primers-on-the-neuroscience-0dc)
 
 - [A randomized placebo-controlled PET study of ketamine´s effect on serotonin1B receptor binding in patients with SSRI-resistant depression](https://www.nature.com/articles/s41398-020-0844-4)
-    - [Some comments by Haidut](http://haidut.me/?p=1086.)
+    - [Some comments by Haidut](http://haidut.me/?p=1086)
     - Most other studies suggest NMDA antagonism or complex  being the reason why ketamine has antidepressant effects. But other similar NMDA antagonists do not act rapidly, suggesting a different mechanism at play with Ketamine. If this is true then most other studies are wrong.
     - [Possible role of brain serotonin in the central effects of ketamine](https://www.researchgate.net/publication/22985524_Possible_role_of_brain_serotonin_in_the_central_effects_of_ketamine)
 - [Ketamine May Relieve Depression By Repairing Damaged Brain Circuits](https://www.npr.org/sections/health-shots/2019/04/11/712295937/ketamine-may-relieve-depression-by-repairing-damaged-brain-circuits)

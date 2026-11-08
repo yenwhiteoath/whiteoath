@@ -10,7 +10,7 @@
     <meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />
     <meta http-equiv="pragma" content="no-cache" />
 
-    <link rel="apple-touch-icon" sizes="180x180" href="{{ relURL "apple-touch-icon.png" }}"}>
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ relURL "apple-touch-icon.png" }}">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ relURL "favicon-32x32.png" }}">
     <link rel="icon" type="image/png" sizes="16x16" href="{{ relURL "favicon-16x16.png" }}">
     <link rel="manifest" href="{{ relURL "site.webmanifest" }}">
@@ -18,22 +18,21 @@
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1b1b" />
 
-    <meta name="description" content="{{ .Title }}">
-
-    <!-- HTML Meta Tags -->
-    <meta name="description" content="White Oath exocore \ knowledge repository">
+    {{ $desc := "White Oath exocore \\ knowledge repository" }}
+    {{ if not .IsHome }}{{ with .Description }}{{ $desc = . }}{{ else }}{{ with .Summary }}{{ $desc = trim (. | plainify | htmlUnescape) " \n\t" | truncate 160 }}{{ end }}{{ end }}{{ end }}
+    <meta name="description" content="{{ $desc }}">
 
     <!-- Facebook Meta Tags -->
-    <meta property="og:url" content="https://whiteoath.net">
+    <meta property="og:url" content="{{ .Permalink }}">
     <meta property="og:type" content="website">
-    <meta property="og:description" content="White Oath exocore \ knowledge repository">
+    <meta property="og:description" content="{{ $desc }}">
     <meta property="og:image" content="https://whiteoath.net/imgs/card_dither.png">
 
     <!-- Twitter Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta property="twitter:domain" content="whiteoath.net">
-    <meta property="twitter:url" content="https://whiteoath.net">
-    <meta name="twitter:description" content="White Oath exocore \ knowledge repository">
+    <meta property="twitter:url" content="{{ .Permalink }}">
+    <meta name="twitter:description" content="{{ $desc }}">
     <meta name="twitter:image" content="https://whiteoath.net/imgs/card_dither.png">
 
     {{ with .OutputFormats.Get "rss" -}}

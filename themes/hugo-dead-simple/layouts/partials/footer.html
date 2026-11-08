@@ -2,7 +2,7 @@
 
 <footer>
 {{ partial "footer_scripts.html" . }}
-{{ partial "search-index.html" . }}
+{{ if .IsHome }}{{ partial "search-index.html" . }}{{ end }}
 </footer>
 
 </body>

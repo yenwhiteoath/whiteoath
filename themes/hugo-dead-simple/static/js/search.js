@@ -1,51 +1,51 @@
-function displayResults (results, store) {
+// Client-side search. The index (/index.json) is only downloaded when a query is run.
+(function () {
+  const script = document.currentScript
+  const indexURL = (script && script.dataset.index) || '/index.json'
   const searchResults = document.getElementById('results')
-  if (results.length) {
-    let resultList = ''
-    // Iterate and build result list elements
-    for (const n in results) {
-      const item = store[results[n].ref]
-      resultList += '<li><p><a href="' + item.url + '">' + item.title + '</a></p>'
-      resultList += '<p>' + item.content.substring(0, 150) + '...</p></li>'
-    }
-    searchResults.innerHTML = resultList
-  } else {
-    searchResults.innerHTML = 'No results found.'
+  const query = new URLSearchParams(window.location.search).get('query')
+  if (!query || !searchResults) return
+
+  const input = document.getElementById('search-input')
+  if (input) input.value = query
+
+  function esc (s) {
+    return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
   }
-}
 
-// Get the query parameter(s)
-const params = new URLSearchParams(window.location.search)
-const query = params.get('query')
-
-// Perform a search if there is a query
-if (query) {
-  // Retain the search input in the form when displaying results
-  document.getElementById('search-input').setAttribute('value', query)
-
-  const idx = lunr(function () {
-    this.ref('id')
-    this.field('title', {
-      boost: 15
-    })
-    this.field('tags')
-    this.field('content', {
-      boost: 10
-    })
-
-    for (const key in window.store) {
-      this.add({
-        id: key,
-        title: window.store[key].title,
-        tags: window.store[key].category,
-        content: window.store[key].content
-      })
+  function display (results, store) {
+    if (!results.length) {
+      searchResults.textContent = 'No results found.'
+      return
     }
-  })
+    searchResults.innerHTML = results.map(r => {
+      const item = store[r.ref]
+      return '<li><p><a href="' + esc(item.permalink) + '">' + esc(item.title) + '</a></p>' +
+        '<p>' + esc((item.contents || '').substring(0, 150)) + '...</p></li>'
+    }).join('')
+  }
 
-  // Perform the search
-  const results = idx.search(query)
-  // Update the list with results
-  displayResults(results, window.store)
-}
-
+  searchResults.textContent = 'Searching...'
+  fetch(indexURL)
+    .then(r => r.json())
+    .then(pages => {
+      const store = {}
+      pages.forEach(p => { store[p.permalink] = p })
+      const idx = lunr(function () {
+        this.ref('permalink')
+        this.field('title', { boost: 15 })
+        this.field('tags', { boost: 5 })
+        this.field('contents', { boost: 10 })
+        pages.forEach(p => this.add({
+          permalink: p.permalink,
+          title: p.title,
+          tags: (p.tags || []).join(' '),
+          contents: p.contents
+        }))
+      })
+      let results
+      try { results = idx.search(query) } catch (e) { results = idx.search(query.replace(/[:~^+\-*]/g, ' ')) }
+      display(results, store)
+    })
+    .catch(() => { searchResults.textContent = 'Search is unavailable right now.' })
+})()

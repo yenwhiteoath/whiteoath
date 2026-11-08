@@ -1,8 +1,8 @@
 [build]
 publish = "public"
-command = "hugo --gc --minify && cp -r ./images/ ./public/"
+command = "hugo --gc --minify"
 
 [context.production.environment]
-HUGO_VERSION = "0.121.1"
+HUGO_VERSION = "0.152.2"
 HUGO_ENV = "production"
 HUGO_ENABLEGITINFO = "true"
