@@ -53,19 +53,18 @@
   font-size: 0.9em;
 }
 
-.theme-toggle {
+.theme-select {
   font: inherit;
   font-size: 0.9em;
   color: var(--text-dim);
-  background: none;
+  background-color: var(--input-background);
   border: 1px solid var(--border-general);
   border-radius: 4px;
-  padding: 2px 8px;
+  padding: 3px 6px;
   cursor: pointer;
-  min-width: 5.2em;
 }
 
-.theme-toggle:hover {
+.theme-select:hover,
+.theme-select:focus {
   color: var(--text);
 }
-

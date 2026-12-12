@@ -17,14 +17,16 @@
           root.dataset.themePref = p;
           var metas = document.querySelectorAll('meta[name="theme-color"]');
           for (var i = 0; i < metas.length; i++) metas[i].setAttribute("content", COLORS[t]);
-          var btn = document.getElementById("theme-toggle");
-          if (btn) { btn.textContent = p; btn.title = "theme: " + p + " [d]"; }
+          var sel = document.getElementById("theme-select");
+          if (sel) sel.value = p;
         }
-        window.cycleTheme = function () {
-          var order = ["system", "light", "dark"];
-          var next = order[(order.indexOf(pref()) + 1) % order.length];
+        window.setTheme = function (next) {
           try { next === "system" ? localStorage.removeItem(KEY) : localStorage.setItem(KEY, next); } catch (e) {}
           apply();
+        };
+        window.cycleTheme = function () {
+          var order = ["system", "light", "dark"];
+          window.setTheme(order[(order.indexOf(pref()) + 1) % order.length]);
         };
         window.applyTheme = apply;
         if (mq.addEventListener) mq.addEventListener("change", apply);
@@ -104,7 +106,12 @@
               <input type="search" id="nav-search-input" name="q" placeholder="search [i]" autocomplete="off">
             </form>
             {{ end }}
-            <button type="button" id="theme-toggle" class="theme-toggle" onclick="cycleTheme()" aria-label="Switch colour theme">system</button>
+            <label hidden for="theme-select">Colour theme</label>
+            <select id="theme-select" class="theme-select" onchange="setTheme(this.value)" title="Colour theme [d]">
+              <option value="system">System</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
           </div>
           <script>applyTheme()</script>
         </nav>
