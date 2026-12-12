@@ -43,6 +43,10 @@ outputs:
   page:
     - html
 
+services:
+  rss:
+    limit: 20   # feed carries full content, so keep it to the 20 newest pages
+
 taxonomies:
   tag: tags
 
