@@ -91,8 +91,26 @@ body {
     sans-serif;
   line-height: 1.54;
   text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
+/* Justified text on a narrow column leaves big gaps between words: align left on phones. */
+@media screen and (max-width: 760px) {
+  body {
+    text-align: left;
+  }
+}
+
+/* Never hyphenate headings, code, tables, navigation or lists of links. */
+h1, h2, h3, h4, h5, h6, pre, code, table, nav, .toc, .post-list, .menu {
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
+p, li {
+  text-wrap: pretty;
+}
 
 @media screen and (min-width: 760px) {
   body {
@@ -109,7 +127,7 @@ body {
 }
 
 main {
-  hyphens: none;
+  overflow-wrap: break-word;
 }
 
 /* BASIC HTML ELEMENTS */
