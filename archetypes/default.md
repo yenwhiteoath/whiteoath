@@ -1,7 +1,7 @@
 ---
 title: '{{ replace .File.ContentBaseName "-" " " | title }}'
 date: {{ .Date }}
-tags = ['']
+tags: []
 toc: true
 draft: false
 ---
