@@ -2,6 +2,7 @@
 title: Taoism - Quotes
 date: 2025-12-25
 tags: ['dharma']
+toc: true
 draft: false
 ---
 ## Taoism - Quotes
