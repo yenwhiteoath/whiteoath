@@ -249,12 +249,6 @@ nav,
   font-weight: 600;
 }
 
-@media screen and (max-width: 760px) {
-  .katex {
-    font-size: 1.05em !important;
-  }
-}
-
 .footnotes {
   margin-top: 60px;
 }
