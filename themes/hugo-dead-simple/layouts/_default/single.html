@@ -2,6 +2,7 @@
 
 {{ $hasTOC := and .Params.toc (strings.Contains .TableOfContents "<li>") }}
 
+<article data-pagefind-body>
 {{ if not .Params.notitle }}
 <div id="single-header">
   <h1>
@@ -12,7 +13,7 @@
         <p id="subtitle">{{ .Params.subtitle }}</p>
     {{ end }}
     {{ if .Params.date }}
-        <span class="datesub">{{ .Date.Format "Jan 2, 2006" }}{{ if .GitInfo }} &nbsp;&nbsp; m. {{
+        <span class="datesub" data-pagefind-ignore>{{ .Date.Format "Jan 2, 2006" }}{{ if .GitInfo }} &nbsp;&nbsp; m. {{
             .Lastmod.Format "Jan 2, 2006" }}{{ end }}</span>
     {{ end }} {{ partial "tags.html" .}}
   </div>
@@ -22,12 +23,13 @@
 {{ end }}
 
 {{ if $hasTOC }}
-<aside class="toc" id="tableOfContentContainer">
+<aside class="toc" id="tableOfContentContainer" data-pagefind-ignore>
   {{ .TableOfContents }}
 </aside>
 {{ end }}
 
 <main>{{ .Content }}</main>
+</article>
 
 {{ if .Params.Next }}
     <br>

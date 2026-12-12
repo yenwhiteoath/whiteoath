@@ -40,7 +40,6 @@ outputs:
   home:
     - html
     - rss
-    - json
   page:
     - html
 

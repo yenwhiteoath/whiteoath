@@ -1,28 +1,32 @@
-/* SEARCH */
-#search-input {
-  padding: 6px;
-  width: 72%;
-}
-
-@media screen and (min-width: 900px) {
-  #search-input {
-    width: 42%;
-  }
-}
-
-@media screen and (min-width: 1150px) {
-  #search-input {
-    width: 33%;
-  }
-}
-
+/* SEARCH (Pagefind UI on the home page, small box in the nav elsewhere) */
 input {
   background-color: var(--input-background);
   color: var(--text);
-  border-color: var(--border-general);
+  border: 1px solid var(--border-general);
   border-radius: 4px;
 }
 
-#results {
-  padding-left: 16px;
+.search {
+  margin: 0.5em 0 1.5em 0;
+  text-align: left;
+}
+
+@media screen and (min-width: 900px) {
+  .search .pagefind-ui__form {
+    max-width: 75%;
+  }
+}
+
+.search .pagefind-ui__result-link,
+.search .pagefind-ui__result-link:visited {
+  color: var(--link);
+}
+
+.search mark {
+  background: var(--code-hl);
+  color: var(--text);
+}
+
+.search-unavailable {
+  color: var(--text-dim);
 }

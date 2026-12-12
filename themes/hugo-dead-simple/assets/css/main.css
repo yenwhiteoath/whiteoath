@@ -42,6 +42,19 @@
   color-scheme: dark;
 }
 
+/* Pagefind search UI follows the site palette (its own CSS sets these on .pagefind-ui, so match that). */
+#search .pagefind-ui {
+  --pagefind-ui-primary: var(--link);
+  --pagefind-ui-text: var(--text);
+  --pagefind-ui-background: var(--input-background);
+  --pagefind-ui-border: var(--border-general);
+  --pagefind-ui-tag: var(--code-background);
+  --pagefind-ui-border-width: 1px;
+  --pagefind-ui-border-radius: 4px;
+  --pagefind-ui-font: inherit;
+  --pagefind-ui-scale: 0.85;
+}
+
 #gitinfo-date {
   color: var(--text-dim);
   filter: opacity(40%);

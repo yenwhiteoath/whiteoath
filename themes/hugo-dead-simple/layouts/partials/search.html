@@ -1,0 +1,21 @@
+{{/* Pagefind search. The index in /pagefind/ is generated after `hugo` by `npx pagefind --site public` (see netlify.toml). */}}
+<script src="{{ relURL "pagefind/pagefind-ui.js" }}"></script>
+<script>
+  (function () {
+    var el = document.getElementById("search");
+    if (!el) return;
+    if (typeof PagefindUI === "undefined") {
+      el.innerHTML = '<p class="search-unavailable">Search index not built. Run <code>npx pagefind --site public</code> after <code>hugo</code>.</p>';
+      return;
+    }
+    var ui = new PagefindUI({
+      element: "#search",
+      showImages: false,
+      showSubResults: true,
+      resetStyles: false,
+      translations: { placeholder: "search [i] ..." }
+    });
+    var q = new URLSearchParams(window.location.search).get("q");
+    if (q) ui.triggerSearch(q);
+  })();
+</script>

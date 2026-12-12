@@ -84,6 +84,9 @@
     | resources.Concat "style.css" | minify | fingerprint }}
     <link rel="stylesheet" type="text/css" href="{{ $CSS.RelPermalink }}" media="all">
 
+    {{ if .IsHome }}
+    <link rel="stylesheet" href="{{ relURL "pagefind/pagefind-ui.css" }}">
+    {{ end }}
   </head>
 
   <body>
@@ -95,6 +98,12 @@
             {{ end }}
           </ul>
           <div class="nav-tools">
+            {{ if not .IsHome }}
+            <form class="nav-search" action="{{ relURL "/" }}" method="get" role="search">
+              <label hidden for="nav-search-input">Search site</label>
+              <input type="search" id="nav-search-input" name="q" placeholder="search [i]" autocomplete="off">
+            </form>
+            {{ end }}
             <button type="button" id="theme-toggle" class="theme-toggle" onclick="cycleTheme()" aria-label="Switch colour theme">system</button>
           </div>
           <script>applyTheme()</script>
