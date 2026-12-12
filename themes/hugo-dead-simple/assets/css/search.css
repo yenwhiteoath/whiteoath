@@ -17,14 +17,42 @@ input {
   }
 }
 
-.search .pagefind-ui__result-link,
-.search .pagefind-ui__result-link:visited {
+#search .pagefind-ui__result-link,
+#search .pagefind-ui__result-link:visited {
   color: var(--link);
 }
 
-.search mark {
+#search mark {
   background: var(--code-hl);
   color: var(--text);
+}
+
+/* Clear button: centred, quiet, matches the theme. */
+#search .pagefind-ui__search-clear {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* The form also wraps the results, so centre on the input (64px * scale tall), not the form. */
+  top: calc(32px * var(--pagefind-ui-scale));
+  transform: translateY(-50%);
+  height: auto;
+  padding: 4px 12px;
+  margin-right: 6px;
+  background: transparent;
+  border: 1px solid var(--border-general);
+  border-radius: 4px;
+  color: var(--text-dim);
+  font-size: 0.85em;
+  line-height: 1.4;
+}
+
+#search .pagefind-ui__search-clear:hover {
+  color: var(--text);
+}
+
+#search .pagefind-ui__search-clear:focus {
+  outline: 1px solid var(--link);
+  outline-offset: 1px;
 }
 
 .search-unavailable {
