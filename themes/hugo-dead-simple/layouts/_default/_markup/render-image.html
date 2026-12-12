@@ -1,3 +1,22 @@
-<p class="imgp">
-  <img loading="lazy" src="{{ .Destination | safeURL }}" alt="{{ .Text }}" {{ with .Title}} title="{{ . }}"{{ end }} />
-</p>
+{{- /*
+  Images under /images/ are converted to WebP when that is smaller (capped at 1600px wide) at build time and get
+  width/height attributes so the page doesn't jump while they load. Anything else is passed through.
+*/ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $src := "" -}}
+{{- if and (not $u.IsAbs) (strings.HasPrefix $u.Path "/images/") -}}
+  {{- $src = resources.Get (strings.TrimPrefix "/" $u.Path) -}}
+{{- end -}}
+{{- $alt := .PlainText -}}
+{{- if and $src (in (slice "png" "jpeg" "webp" "tiff" "bmp") $src.MediaType.SubType) -}}
+  {{- /* Candidates: the original (resized if too wide) and a WebP copy; keep whichever is smaller,
+         since WebP loses to PNG on some flat or pixel-art images. */ -}}
+  {{- $img := $src -}}
+  {{- $resize := "" -}}
+  {{- if gt $src.Width 1600 }}{{ $resize = "resize 1600x " }}{{ $img = $src.Process "resize 1600x" }}{{ end -}}
+  {{- $webp := $src.Process (printf "%swebp q75" $resize) -}}
+  {{- if lt (len $webp.Content) (len $img.Content) }}{{ $img = $webp }}{{ end -}}
+<p class="imgp"><img loading="lazy" decoding="async" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $alt }}"{{ with .Title }} title="{{ . }}"{{ end }} /></p>
+{{- else -}}
+<p class="imgp"><img loading="lazy" decoding="async" src="{{ .Destination | safeURL }}" alt="{{ $alt }}"{{ with .Title }} title="{{ . }}"{{ end }} /></p>
+{{- end -}}

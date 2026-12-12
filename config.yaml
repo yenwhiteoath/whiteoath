@@ -50,10 +50,13 @@ services:
 taxonomies:
   tag: tags
 
-# Serve the top-level images/ folder at /images/ (keeps editor previews working).
+# Serve the top-level images/ folder at /images/ (keeps editor previews working),
+# and also expose it to Hugo's image processing (see render-image.html).
 module:
   mounts:
     - source: static
       target: static
     - source: images
       target: static/images
+    - source: images
+      target: assets/images
