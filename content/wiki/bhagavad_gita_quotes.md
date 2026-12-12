@@ -3,6 +3,7 @@ title: Bhagavad Gita quotes
 date: 2022-12-25
 tags: ['dharma']
 draft: false
+aliases: ['/archive/bhagavad_gita/']
 ---
 
 Do thou fight for the sake of fighting, without considering happiness or distress, loss or gain, victory or defeat—and, by so doing, you shall never incur sin
