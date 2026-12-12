@@ -1,7 +1,7 @@
 ---
 title: Adamantanes
 date: 2025-08-11
-tags: ['biochem']
+tags: ['health']
 draft: false
 ---
 ## Amantadine

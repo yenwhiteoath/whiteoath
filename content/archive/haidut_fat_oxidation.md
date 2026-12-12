@@ -1,7 +1,7 @@
 ---
 title: Glucose vs fat oxidation (posts by haidut)
 date: 2022-12-11
-tags: ['biochem']
+tags: ['health']
 toc: true
 draft: false
 ---

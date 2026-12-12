@@ -1,7 +1,7 @@
 ---
 title: Ray Peat resources
 date: 2022-10-24
-tags: ['biochem']
+tags: ['health']
 toc: true
 draft: false
 ---

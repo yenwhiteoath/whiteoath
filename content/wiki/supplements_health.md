@@ -1,7 +1,7 @@
 ---
 title: Supplements & misc. health issues
 date: 2022-10-10
-tags: ['biochem']
+tags: ['health']
 toc: true
 draft: false
 ---

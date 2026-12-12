@@ -1,7 +1,7 @@
 ---
 title: Videogames as Nootropics
 date: 2023-03-09
-tags: ['videogames', 'hyperdata']
+tags: ['videogames', 'mind']
 draft: false
 ---
 

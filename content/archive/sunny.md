@@ -1,7 +1,7 @@
 ---
 title: Sunny's twitter threads
 date: 2022-10-09
-tags: ['hyperdata']
+tags: ['network']
 toc: true
 draft: false
 ---

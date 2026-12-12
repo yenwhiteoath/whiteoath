@@ -1,7 +1,7 @@
 ---
 title: Arylcyclohexylamines
 date: 2022-10-10
-tags: ['biochem']
+tags: ['health']
 toc: true
 draft: false
 ---

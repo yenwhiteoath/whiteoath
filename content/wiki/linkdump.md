@@ -1,7 +1,7 @@
 ---
 title: Linkdump
 date: 2022-11-19
-tags: ['hyperdata']
+tags: ['network']
 toc: true
 draft: false
 ---

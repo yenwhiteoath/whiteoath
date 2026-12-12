@@ -1,7 +1,7 @@
 ---
 title: Bicameral Mind
 date: 2022-10-12
-tags: ['history', 'hyperdata']
+tags: ['history', 'mind']
 toc: true
 draft: false
 ---
