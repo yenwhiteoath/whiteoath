@@ -2,11 +2,14 @@
 publish = "public"
 command = "hugo --gc --minify && npx -y pagefind@1 --site public"
 
-[context.production.environment]
+# Tool versions for every build (production, deploy previews, branch deploys).
+[build.environment]
 HUGO_VERSION = "0.152.2"
-HUGO_ENV = "production"
 HUGO_ENABLEGITINFO = "true"
 NODE_VERSION = "22"
+
+[context.production.environment]
+HUGO_ENV = "production"
 
 # Caching. HTML keeps Netlify's default (always revalidated), so new posts show up at once.
 # Files whose names contain a content hash never change, so browsers can keep them for a year.
