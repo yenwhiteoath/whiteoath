@@ -82,7 +82,7 @@
         (resources.Get "css/search.css")
         (resources.Get "css/code.css")
         (resources.Get "css/tables.css")
-    | resources.Concat "style.css" | minify | fingerprint }}
+    | resources.Concat "css/style.css" | minify | fingerprint }}
     <link rel="stylesheet" type="text/css" href="{{ $CSS.RelPermalink }}" media="all">
 
     {{ if .IsHome }}
