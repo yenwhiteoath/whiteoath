@@ -4,7 +4,8 @@
     if (document.activeElement.isContentEditable) {
       return false;
     }
-    if (document.activeElement.tagName == "INPUT") {
+    var tag = document.activeElement.tagName;
+    if (tag == "INPUT" || tag == "TEXTAREA" || tag == "SELECT") {
       return false;
     }
     if (e.altKey || e.ctrlKey || e.shiftKey) {
@@ -19,6 +20,9 @@
       e.preventDefault();
       e.stopPropagation();
       window.location.href = "/tags/";
+    } else if (key === "d" && window.cycleTheme) {
+      e.preventDefault();
+      window.cycleTheme();
     } else if (key === "i") {
       e.preventDefault();
       e.stopPropagation();

@@ -41,10 +41,7 @@
   color: var(--text-dim);
 }
 
-#tags a {
-  filter: brightness(80%);
-}
-
+#tags a,
 #tags a:visited {
-  filter: brightness(80%);
+  color: var(--tag-link);
 }

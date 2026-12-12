@@ -23,3 +23,49 @@
   text-decoration: underline;
 }
 
+
+/* Nav: links on the left, search + theme toggle on the right. */
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4em 1em;
+  margin-bottom: 10px;
+}
+
+.site-nav .menu {
+  margin: 1em 0 0 0;
+  padding: 0;
+}
+
+.nav-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  margin-top: 1em;
+}
+
+.nav-search input {
+  padding: 3px 6px;
+  width: 11em;
+  font: inherit;
+  font-size: 0.9em;
+}
+
+.theme-toggle {
+  font: inherit;
+  font-size: 0.9em;
+  color: var(--text-dim);
+  background: none;
+  border: 1px solid var(--border-general);
+  border-radius: 4px;
+  padding: 2px 8px;
+  cursor: pointer;
+  min-width: 5.2em;
+}
+
+.theme-toggle:hover {
+  color: var(--text);
+}
+
