@@ -7,7 +7,7 @@
     {{/* Theme: runs before the stylesheet so there is no flash of the wrong theme. */}}
     <script>
       (function () {
-        var KEY = "theme", COLORS = { light: "#fff2d1", dark: "#1c1a17" };
+        var KEY = "theme", COLORS = { light: "#fff2d1", dark: "#0b111d" };
         var mq = window.matchMedia("(prefers-color-scheme: dark)");
         function pref() { try { return localStorage.getItem(KEY) || "system"; } catch (e) { return "system"; } }
         function apply() {
@@ -40,7 +40,7 @@
     <link rel="manifest" href="{{ relURL "site.webmanifest" }}">
 
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff2d1" />
-    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1c1a17" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b111d" />
 
     {{ $desc := "White Oath exocore \\ knowledge repository" }}
     {{ if not .IsHome }}{{ with .Description }}{{ $desc = . }}{{ else }}{{ with .Summary }}{{ $desc = trim (. | plainify | htmlUnescape) " \n\t" | truncate 160 }}{{ end }}{{ end }}{{ end }}

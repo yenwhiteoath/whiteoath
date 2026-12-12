@@ -20,25 +20,25 @@
   color-scheme: light;
 }
 
-/* Dark: warm charcoal, same character as the cream theme. */
+/* Dark: deeper navy. */
 :root[data-theme="dark"] {
-  --background: #1c1a17;
-  --complimentary: #b5ab96;
-  --text: #e2dccd;
-  --code: #e2dccd;
-  --text-dim: #a69f90;
-  --link: #8fb0ee;
-  --link-visited: #b9a3e0;
-  --tag-link: #7d9bd4;
-  --code-background: #2a2621;
+  --background: #0b111d;
+  --complimentary: #7a8daf;
+  --text: #d7dfec;
+  --code: #d7dfec;
+  --text-dim: #8d9bb3;
+  --link: #79aaf7;
+  --link-visited: #ad9cf0;
+  --tag-link: #6a96df;
+  --code-background: #141d31;
   --code-border: transparent;
-  --code-hl: #3d372f;
-  --border-general: #4a443b;
-  --table-th: #322d27;
-  --table-tr: #24211d;
-  --toc-background: #24211d;
-  --toc-border: #4a443b;
-  --input-background: #24211d;
+  --code-hl: #22304a;
+  --border-general: #24324b;
+  --table-th: #18223a;
+  --table-tr: #0f1626;
+  --toc-background: #0f1626;
+  --toc-border: #24324b;
+  --input-background: #0f1626;
   color-scheme: dark;
 }
 
