@@ -15,6 +15,20 @@
       resetStyles: false,
       translations: { placeholder: "search [i] ..." }
     });
+    // Match the search box width to the menu links above it.
+    var links = document.querySelectorAll(".site-nav .menu a");
+    function fit() {
+      if (!links.length) return;
+      // Rightmost link edge, so a menu that wraps onto two lines still gives its full width.
+      var right = 0;
+      for (var i = 0; i < links.length; i++) right = Math.max(right, links[i].getBoundingClientRect().right);
+      var w = right - el.getBoundingClientRect().left;
+      if (w > 0) el.style.setProperty("--search-w", Math.min(w, el.clientWidth) + "px");
+    }
+    fit();
+    window.addEventListener("resize", fit);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+
     var q = new URLSearchParams(window.location.search).get("q");
     if (q) ui.triggerSearch(q);
   })();

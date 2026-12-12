@@ -12,8 +12,19 @@ input {
 }
 
 /* Compact search box: Pagefind's default is a 64px-tall input with 21px bold text. */
-#search .pagefind-ui__form {
-  max-width: 34em;
+/* The search box lines up with the end of the menu links above it (width set by
+   search.html as --search-w); the results below keep their own reading width. */
+#search {
+  --search-w: 26em;
+}
+
+#search .pagefind-ui__search-input {
+  width: 100%;
+  max-width: var(--search-w);
+}
+
+#search .pagefind-ui__search-clear {
+  right: max(6px, calc(100% - var(--search-w) + 6px));
 }
 
 #search .pagefind-ui__search-input {
@@ -74,7 +85,6 @@ input {
   transform: translateY(-50%);
   height: auto;
   padding: 4px 12px;
-  margin-right: 6px;
   background: transparent;
   border: 1px solid var(--border-general);
   border-radius: 4px;
