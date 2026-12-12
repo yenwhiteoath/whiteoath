@@ -45,6 +45,9 @@
     {{ $desc := "White Oath exocore \\ knowledge repository" }}
     {{ if not .IsHome }}{{ with .Description }}{{ $desc = . }}{{ else }}{{ with .Summary }}{{ $desc = trim (. | plainify | htmlUnescape) " \n\t" | truncate 160 }}{{ end }}{{ end }}{{ end }}
     <meta name="description" content="{{ $desc }}">
+    {{/* Official address of this page (built from baseURL, i.e. https://whiteoath.net/...), so
+         copies on *.netlify.app, deploy previews or ?q= search links don't count as duplicates. */}}
+    <link rel="canonical" href="{{ .Permalink }}">
 
     <!-- Facebook Meta Tags -->
     <meta property="og:url" content="{{ .Permalink }}">
