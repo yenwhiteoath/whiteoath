@@ -5,8 +5,6 @@ tags: ['aesthetics']
 toc: true
 draft: false
 ---
-# Sohei drip
-
 [Baraka](https://www.youtube.com/watch?v=CGLMerMdWkE)
 
 

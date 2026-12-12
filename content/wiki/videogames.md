@@ -6,8 +6,6 @@ toc: true
 draft: false
 ---
 
-# Videogame lists
-
 ![](/images/jsfr.jpg)
 
 ## Latest favorites

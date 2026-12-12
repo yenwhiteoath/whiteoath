@@ -5,8 +5,6 @@ tags: ['videogames']
 draft: false
 ---
 
-# Paul Skallas on videogames
-
 (ARCHIVER NOTE: some images/hyperlinked texts from the original are omitted)
 
 What Happened to Video Games?
