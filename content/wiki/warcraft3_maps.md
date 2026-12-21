@@ -2,7 +2,7 @@
 title: Warcraft 3 custom maps
 date: 2022-10-07
 tags: ['videogames']
-toc: true
+toc: false
 draft: false
 ---
 

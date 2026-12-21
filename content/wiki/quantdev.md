@@ -2,7 +2,7 @@
 title: Algorithmic trading & Quant finance
 date: 2023-04-18
 tags: ['computing', 'finance']
-toc: true
+toc: false
 draft: false
 ---
 

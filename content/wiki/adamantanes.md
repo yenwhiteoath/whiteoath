@@ -6,9 +6,11 @@ draft: false
 ---
 ## Amantadine
 
-> In 1993, amantadine was found to bind to the sigma σ1 receptor with relatively high affinity (Ki = 20.25 μM).[11][48] In 2004, it was discovered that amantadine and memantine bind to and act as agonists of the sigma σ1 receptor (Ki = 7.44 μM and 2.60 μM, respectively) and that activation of the σ1 receptor is potentially involved in the dopaminergic effects of amantadine at therapeutically relevant concentrations.[49] σ1 receptor activation is one of amantadine's more potent actions.[11][49] σ1 receptor agonists enhance tyrosine hydroxylase activity, modulate NMDA-stimulated dopamine release, increase dopamine release in the striatum in vivo, and decrease dopamine reuptake.[11]
+From [Wikipedia: Amantadine](https://en.wikipedia.org/wiki/Amantadine):
 
-> Amantadine has been found to increase aromatic amino acid decarboxylase expression.[11] This enzyme is responsible for the synthesis of dopamine from L-DOPA.[11] An imaging study in humans found that amantadine increased AADC activity in the striatum by up to 27%.[11]
+> In 1993, amantadine was found to bind to the sigma σ1 receptor with relatively high affinity (Ki = 20.25 μM). In 2004, it was discovered that amantadine and memantine bind to and act as agonists of the sigma σ1 receptor (Ki = 7.44 μM and 2.60 μM, respectively) and that activation of the σ1 receptor is potentially involved in the dopaminergic effects of amantadine at therapeutically relevant concentrations. σ1 receptor activation is one of amantadine's more potent actions. σ1 receptor agonists enhance tyrosine hydroxylase activity, modulate NMDA-stimulated dopamine release, increase dopamine release in the striatum in vivo, and decrease dopamine reuptake.
+
+> Amantadine has been found to increase aromatic amino acid decarboxylase expression. This enzyme is responsible for the synthesis of dopamine from L-DOPA. An imaging study in humans found that amantadine increased AADC activity in the striatum by up to 27%.
 
 
 - [Potential antidepressant effect of amantadine: a review of preclinical studies and clinical trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC6899375/)
@@ -26,10 +28,8 @@ draft: false
   - An ED50 (tremor) dose of amantadine decreases the concentration of 5-hydroxyindoleacetic acid (5-HIAA) in rat brain (by 30-50%), particularly when this is elevated due to pretreatment with 5-hydroxytryptophan.
 - [Amantadine protects dopamine neurons by a dual action: reducing activation of microglia and inducing expression of GDNF in astroglia ](https://pubmed.ncbi.nlm.nih.gov/21586298/)
 - [The noradrenaline transporter as site of action for the anti-Parkinson drug amantadine](https://neurocluster-db.meduniwien.ac.at/db_files/pub_art_377.pdf)
-  -  Amantadine induced NAT-mediated release at concentrations of 10e100 mM in
-superfusion experiments and blocked NAT-mediated cytotoxicity
-  - Thus, amantadine acted as “amphetamine-like releaser” with selec-
-tivity for the noradrenergic system
+  -  Amantadine induced NAT-mediated release at concentrations of 10–100 μM in superfusion experiments and blocked NAT-mediated cytotoxicity
+  - Thus, amantadine acted as “amphetamine-like releaser” with selectivity for the noradrenergic system
 - [The effect of amantadine on prolactin levels and galactorrhea on neuroleptic-treated patients](https://pubmed.ncbi.nlm.nih.gov/6117579/)
   - Plasma prolactin levels were measured in eight of the 11 subjects, and there was a significant decrease in these levels for the group. Presumably these effects are due to amantadine's properties as a dopamine agonist and suggest a possible use of amantadine in the treatment of neuroleptic-induced galactorrhea. 
 

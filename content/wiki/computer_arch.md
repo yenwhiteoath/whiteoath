@@ -7,7 +7,7 @@ toc: true
 draft: false
 ---
 
-![asdf](/images/pcb.png)
+![PCB](/images/pcb.png)
 
 ## Courses
 - [Fundamentals of Computer Systems (Brown CSCI0300)](https://cs.brown.edu/courses/csci0300/2022/schedule.html)

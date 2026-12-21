@@ -2,7 +2,7 @@
 title: Sohei drip
 date: 2022-10-07
 tags: ['aesthetics']
-toc: true
+toc: false
 draft: false
 ---
 [Baraka](https://www.youtube.com/watch?v=CGLMerMdWkE)

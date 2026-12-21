@@ -2,13 +2,13 @@
 title: 'Anime list'
 date: 2022-10-08
 tags: ['aesthetics']
-toc: true
+toc: false
 draft: false
 ---
 
 - Naruto
 - Naruto Shippuden
-- Full Metal Alchemist
+- Fullmetal Alchemist
 - Death Note
 - Angel Beats!
 - Clannad

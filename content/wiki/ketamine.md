@@ -2,7 +2,7 @@
 title: Arylcyclohexylamines
 date: 2022-10-10
 tags: ['health']
-toc: true
+toc: false
 draft: false
 ---
 
@@ -20,7 +20,7 @@ In any case people should dive in without expectations, start small and decide o
 
 - [A randomized placebo-controlled PET study of ketamine´s effect on serotonin1B receptor binding in patients with SSRI-resistant depression](https://www.nature.com/articles/s41398-020-0844-4)
     - [Some comments by Haidut](http://haidut.me/?p=1086)
-    - Most other studies suggest NMDA antagonism or complex  being the reason why ketamine has antidepressant effects. But other similar NMDA antagonists do not act rapidly, suggesting a different mechanism at play with Ketamine. If this is true then most other studies are wrong.
+    - Most other studies suggest NMDA antagonism or more complex mechanisms being the reason why ketamine has antidepressant effects. But other similar NMDA antagonists do not act rapidly, suggesting a different mechanism at play with Ketamine. If this is true then most other studies are wrong.
     - [Possible role of brain serotonin in the central effects of ketamine](https://www.researchgate.net/publication/22985524_Possible_role_of_brain_serotonin_in_the_central_effects_of_ketamine)
 - [Ketamine May Relieve Depression By Repairing Damaged Brain Circuits](https://www.npr.org/sections/health-shots/2019/04/11/712295937/ketamine-may-relieve-depression-by-repairing-damaged-brain-circuits)
   - “…So Liston and a team of scientists from the U.S. and Japan gave mice a stress hormone that caused them to act depressed. For example, the animals lost interest in favorite activities like eating sugar and exploring a maze. Then the team used a special laser microscope to study the animals’ brains. The researchers were looking for changes to synapses. “Stress is associated with a loss of synapses in this region of the brain that we think is important in depression,” Liston says. And sure enough, the stressed-out mice lost a lot of synapses. Next, the scientists gave the animals a dose of ketamine. And Liston says that’s when they noticed something surprising. “Ketamine was actually restoring many of the exact same synapses in their exact same configuration that existed before the animal was exposed to chronic stress,” he says. In other words, the drug seemed to be repairing brain circuits that had been damaged by stress.”

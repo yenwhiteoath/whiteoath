@@ -31,7 +31,8 @@ With widescreen? 1.30.1
 - **1.27b** is the latest offline version (only requires the patch file, no need to connect to Battle.net). However, 1.27a introduced the missing ambient sounds bug that didn't get resolved until 1.30.1
 - **1.29.2** is a relatively bug-free single-player with widescreen support. 1.29.1 is also passable but has more bugs. Check the patch notes to see if you mind.
 - **1.30.1** and on fix the ambient sounds issue. This is also the version supported by WC3Connect if you ever want to play online multiplayer including custom maps in a Battle.net-like environment, but outside Blizzard's official Battle.net
-- **1.31.1** is the latest pre-Reforged version. This version added a lot of modding/world editor updates like LUA support.
+- **1.31.1** is the latest pre-Reforged version. This version added a lot of modding/world editor updates like Lua support.
+
 PTR builds do not support LAN play
 
 **Find instructions and links for patches and individual client downloads here:**

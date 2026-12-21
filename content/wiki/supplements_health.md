@@ -16,7 +16,7 @@ draft: false
 
 ## L-theanine
 - [Inhibiting effects of theanine on caffeine stimulation evaluated by EEG in the rat](https://pubmed.ncbi.nlm.nih.gov/10737183/)
-  - "...Next, the stimulatory effects of caffeine were inhibited by an i.v. administration of theanine at a level higher than 5 micromol/kg (0.781 mg/kg) b.w., and the results suggested that theanine has an antagonistic effect on caffeine's stimulatory action at an almost equivalent molar concentration."
+  - "...Next, the stimulatory effects of caffeine were inhibited by an i.v. administration of theanine at a level higher than 5 micromol/kg (0.781 [sic, 0.871] mg/kg) b.w., and the results suggested that theanine has an antagonistic effect on caffeine's stimulatory action at an almost equivalent molar concentration."
 - [Preventive effect of theanine intake on stress-induced impairments of hippocamapal long-term potentiation and recognition memory](https://www.sciencedirect.com/science/article/abs/pii/S0361923013000397)
 - [Protective effect of l-theanine on chronic restraint stress-induced cognitive impairments in mice](https://www.sciencedirect.com/science/article/abs/pii/S0006899313001856)
 - [Anti-Stress, Behavioural and Magnetoencephalography Effects of an L-Theanine-Based Nutrient Drink](https://pubmed.ncbi.nlm.nih.gov/26797633/)
@@ -51,12 +51,3 @@ draft: false
 - [Effect of environmental and pharmaceutical exposures on fetal testis development and function](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6601394/)
 - [Plasticenta: First evidence of microplastics in human placenta](https://www.sciencedirect.com/science/article/pii/S0160412020322297)
 - [Sperm Count Zero](https://www.gq.com/story/sperm-count-zero)
-
-
-## Glutamate and mental illness
-- [High intelligence: A risk factor for psychological and physiological overexcitabilities](https://www.sciencedirect.com/science/article/pii/S0160289616303324)
-  - High IQ = high glutamate personality
-  - "Specifically, those with a high intellectual capacity (hyper brain) possess overexcitabilities in various domains that may predispose them to certain psychological disorders as well as physiological conditions involving elevated sensory, and altered immune and inflammatory responses"
-- [How stress tears us apart](https://www.eurekalert.org/news-releases/717056)
-    - "...The investigations conducted by the researchers led them to an enzyme involved in the process of protein degradation: MMP-9. It was already known that chronic stress causes a massive release of glutamate, a molecule that acts on NMDA receptors, which are essential for synaptic plasticity and thus for memory. What these researchers found now is that these receptors activated the MMP-9 enzymes which, like scissors, literally cut the nectin-3 cell adhesion proteins...Interestingly, MMP-9 expression is also involved in other pathologies, such as neurodegenerative diseases, including ALS or epilepsy. "
-- [High Levels Of Glutamate Implicated In Depression / Suicide](https://www.newscientist.com/article/dn25719-blood-molecule-predicts-success-of-antidepressants/)

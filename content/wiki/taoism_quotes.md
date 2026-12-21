@@ -8,10 +8,7 @@ draft: false
 ## Taoism - Quotes
 From `Thomas Cleary - The Taoism Reader`
 
-### Tao-te Ching
-
-
-### Hui-nan-Tzu
+### Huai-nan-tzu
 > Outwardly go along with the flow, while inwardly keeping
 your true nature. Then your eyes and ears will not be
 dazzled, your thoughts will not be confused, while the spirit

@@ -18,7 +18,7 @@ Red Pine for Heart/Diamond, BDK or Shambhala are good for others.
 
 ### Prajnaparamita
 - **The Heart Sutra**
-  - The sutra itself is 2 pages but the commentary is a great introduction to Buddhism and to how Mahayana differs from Śrāvaka traditions.
+  - The sutra itself is 2 pages but Red Pine's commentary is a great introduction to Buddhism and to how Mahayana differs from Śrāvaka traditions.
 - The Diamond Sutra
 
 ### Tiantai/Tendai
@@ -38,7 +38,7 @@ Red Pine for Heart/Diamond, BDK or Shambhala are good for others.
 - Tathāgatagarbha sūtra
 - The Sutra of Queen Srimala of the Lion's Roar
 
-### Huayen
+### Huayan
 - Avatamsaka Sutra
 
 ### Misc
@@ -47,8 +47,8 @@ Red Pine for Heart/Diamond, BDK or Shambhala are good for others.
 ## Madhyamaka
 ### Nāgārjuna 
 - Mulamadhyamakakarika - Verses on the Middle Way
-- Yuktisaktika - Sixty Verses on Reasoning
-- Sunyataspati - Seventy Verses on Emptiness
+- Yuktiṣaṣṭikā - Sixty Verses on Reasoning
+- Śūnyatāsaptati - Seventy Verses on Emptiness
 - Vigrahavyavartani - Countering Hostile Objections (a reply to objections against his work)
 - Vaidalyaprakarana - The Treatise that Grinds into Little Pieces (an attack on the categories of the Hindu epistemologists (Nyaya))
 - Vyavaharasiddhi - a proof of the conventional realm (this work is lost save for a few verses, and some Tibetans substituted the Ratnavali (The Jewel Garland))

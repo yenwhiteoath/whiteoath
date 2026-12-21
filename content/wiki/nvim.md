@@ -95,7 +95,7 @@ draft: false
     set wildmenu
     set showmatch
 
-    set history=500
+    set history=10000
 
     set scrolloff=1
     set sidescrolloff=5
@@ -121,5 +121,7 @@ draft: false
     command W w
     command Q q
     nnoremap Q <nop>
-    set pastetoggle=<F2>
+    if !has('nvim')
+        set pastetoggle=<F2>
+    endif
     set clipboard=unnamedplus
