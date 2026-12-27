@@ -124,7 +124,7 @@ p, li {
 @media screen and (min-width: 1150px) {
   body {
     margin: auto;
-    max-width: 62vw;
+    max-width: clamp(44rem, 56vw, 60rem);
   }
 }
 

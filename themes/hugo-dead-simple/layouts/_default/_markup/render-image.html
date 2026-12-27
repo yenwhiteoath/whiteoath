@@ -16,7 +16,7 @@
   {{- if gt $src.Width 1600 }}{{ $resize = "resize 1600x " }}{{ $img = $src.Process "resize 1600x" }}{{ end -}}
   {{- $webp := $src.Process (printf "%swebp q75" $resize) -}}
   {{- if lt (len $webp.Content) (len $img.Content) }}{{ $img = $webp }}{{ end -}}
-<p class="imgp"><img loading="lazy" decoding="async" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $alt }}"{{ with .Title }} title="{{ . }}"{{ end }} /></p>
+<img class="imgp" loading="lazy" decoding="async" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $alt }}"{{ with .Title }} title="{{ . }}"{{ end }} />
 {{- else -}}
-<p class="imgp"><img loading="lazy" decoding="async" src="{{ .Destination | safeURL }}" alt="{{ $alt }}"{{ with .Title }} title="{{ . }}"{{ end }} /></p>
+<img class="imgp" loading="lazy" decoding="async" src="{{ .Destination | safeURL }}" alt="{{ $alt }}"{{ with .Title }} title="{{ . }}"{{ end }} />
 {{- end -}}
