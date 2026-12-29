@@ -25,10 +25,10 @@ draft: false
 - [Prabhakar Ragde - flanerie on C](https://cs.uwaterloo.ca/~plragde/flaneries/IYMLC/)
 - [What Every Programmer Should Know About Memory](https://people.freebsd.org/~lstewart/articles/cpumemory.pdf)
 - [Malloc tutorial](https://danluu.com/malloc-tutorial/)
-- [A Whirlwind Tutorial on Creating Really Teensy ELF Executables for Linux ](https://muppetlabs.com/~breadbox/software/tiny/teensy.html)
+- [A Whirlwind Tutorial on Creating Really Teensy ELF Executables for Linux](https://muppetlabs.com/~breadbox/software/tiny/teensy.html)
 - [Awesome ELF Resources](https://github.com/tmpout/awesome-elf)
 - [ARM or x86? ISA Doesn’t Matter](https://chipsandcheese.com/2021/07/13/arm-or-x86-isa-doesnt-matter/)
 - [The Semiconductor Ecosystem Explained](https://semiwiki.com/semiconductor-manufacturers/307494-the-semiconductor-ecosystem-explained/)
-- https://travisdowns.github.io/
-- https://johnnysswlab.com/
-- http://0x80.pl/notesen.html
+- [Performance Matters (Travis Downs)](https://travisdowns.github.io/)
+- [Johnny's Software Lab](https://johnnysswlab.com/)
+- [Wojciech Muła's notes (0x80.pl)](http://0x80.pl/notesen.html)

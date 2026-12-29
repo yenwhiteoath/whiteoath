@@ -56,7 +56,7 @@ draft: false
 - **Third Jhāna**: Characterized by happiness, equanimity, and mindfulness. Joy fades, leaving a quieter contentment and balance.
 - **Fourth Jhāna**: Characterized by equanimity, purity of mindfulness, and neither pleasure nor pain. A state of profound stillness and mental clarity.
 
-## Five hindrances
+## Five Hindrances
 - **Kāmacchanda (Sense Desire)**: Craving for pleasant sights, sounds, smells, tastes, sensations, or thoughts.
 - **Byāpāda (Ill Will)**: Anger, resentment, hostility, or aversion toward people, situations, or experiences.
 - **Thīna-middha (Sloth and Torpor)**: Mental dullness, lethargy, sleepiness, and lack of energy.

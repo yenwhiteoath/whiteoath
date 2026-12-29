@@ -6,7 +6,6 @@ toc: true
 draft: false
 ---
 
-## Ray Peat resources
 -   [Ray Peat: Where to Start](https://impero.substack.com/p/raypeat)
 -   [Bioenergetics I - Introduction](https://impero.substack.com/p/bioenergetics-i-introduction)
 -   [Bioenergetics I - Introduction (appendix)](https://impero.notion.site/Bioenergetics-I-Introduction-appendix-986e7a163f0a4df3a014382bdaf01c78#8069455d51e741deb82c77c8aa109cb5)
@@ -108,7 +107,6 @@ On the other hand, people with a sickly metabolism often feel cold—especially 
 - Diagnosed hypothyroid
 - Premenstrual syndrome (PMS) symptoms
 - Often sick
-- Easily fatigued
 - Inability to concentrate/focus
 - Bad dreams/nightmares
 - Cessation of menstruation (amenorrhea)

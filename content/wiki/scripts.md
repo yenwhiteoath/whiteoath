@@ -7,7 +7,7 @@ toc: true
 draft: false
 ---
 
-## convert
+## imagemagick
 
 rotate
 
@@ -31,7 +31,7 @@ resize height to pixels
 
 tile all images in folder
 
-`magick montage * output.jpg`
+`magick montage *.jpg ../output.jpg`
 
 convert pdf to jpg, one image per page (needs Ghostscript)
 
@@ -47,7 +47,7 @@ dither of an image
 
 optimized dither
 
-`magick input.png -filter Triangle -define filter:support=2 -thumbnail 1200 -unsharp 0.25x0.08+8.3+0.045 -dither FloydSteinberg -type Grayscale -colors 2 -posterize 136 -quality 82 -define jpeg:fancy-upsampling=off -define png:compression-filter=5 -define png:compression-level=9 -define png:compression-strategy=1 -define png:exclude-chunk=all -interlace none -colorspace sRGB output.png`
+`magick input.png -filter Triangle -define filter:support=2 -thumbnail 1200 -unsharp 0.25x0.08+8.3+0.045 -dither FloydSteinberg -type Grayscale -colors 2 -define png:compression-filter=5 -define png:compression-level=9 -define png:compression-strategy=1 -define png:exclude-chunk=all -interlace none -colorspace sRGB output.png`
 
 ## ffmpeg/yt-dlp
 
@@ -57,7 +57,7 @@ convert audio files
 
 mp4 to webm
 
-`find "./" -name '*.mp4' -exec sh -c 'ffmpeg -i "$0" -c:v libvpx -crf 10 -b:v 2M -c:a libvorbis "${0%%.mp4}.webm"' {} \;`
+`find "./" -name '*.mp4' -exec sh -c 'ffmpeg -i "$0" -c:v libvpx -crf 10 -b:v 2M -c:a libvorbis "${0%.mp4}.webm"' {} \;`
 
 mkv to timestamped webm with subtitles
 
@@ -79,7 +79,7 @@ find all files containing text pattern (recursive/line number/match whole word)
 
 replace text recursively under directory
 
-`grep -rlZ --exclude-dir=.git oldtext . | xargs -0 sed -i 's/oldtext/newtext/g'`
+`grep -rlZ --exclude-dir=.git oldtext . | xargs -0r sed -i 's/oldtext/newtext/g'`
 
 ## wget
 

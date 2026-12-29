@@ -6,8 +6,6 @@ toc: false
 draft: false
 ---
 
-## Dialectical Materialism reading list
-
 -   [Vladimir Ilyich Lenin - Karl Marx (A Brief Biographical Sketch With an Exposition of Marxism)](https://www.marxists.org/archive/lenin/works/1914/granat/ch02.htm)
 -   [Vladimir Ilyich Lenin - On the Question of Dialectics](https://www.marxists.org/archive/lenin/works/1915/misc/x02.htm)
 -   [Leon Trotsky - The ABC of Materialist Dialectics](https://www.marxists.org/archive/trotsky/1939/12/abc.htm)

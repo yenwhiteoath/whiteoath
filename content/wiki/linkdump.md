@@ -12,7 +12,6 @@ draft: false
 - [Pseudoerasmus](https://pseudoerasmus.com/) - economic history
 - [Andrew Batson](https://andrewbatson.com/) - China's economy
 - [Chuang](https://chuangcn.org/) - communist journal on China
-- [the singularity is nearer](https://geohot.github.io/blog/) - George Hotz
 - [Zygote](https://zyg.edith.reisen/)
 
 ## Internet & network culture
@@ -25,9 +24,8 @@ draft: false
 
 ## Philosophy & psychology
 - [The genealogy of Nick Land's anti-anthropocentric philosophy](https://theses.ncl.ac.uk/jspui/bitstream/10443/3350/1/Overy%2C%20S.%202016.pdf) - S. Overy, PhD thesis (2016)
-- [Freebased Guattari](https://psuedoanalysis.blogspot.com/p/freebased-guattari.html)
+- [P s u e d o a n a l y s i s](https://psuedoanalysis.blogspot.com/)
 - [The art of war: Deleuze, Guattari, Debord and the Israeli Defence Force](https://web.archive.org/web/20230204151232/https://www.metamute.org/editorial/articles/art-war-deleuze-guattari-debord-and-israeli-defence-force)
-- [Nietzsche - Thus Spake Zarathustra](http://nietzsche.holtof.com/Nietzsche_thus_spake_zarathustra/I_01.html)
 - [The mysterious Jung: his cult, the lies he told, and the occult](https://www.hgi.org.uk/resources/delve-our-extensive-library/interviews/mysterious-jung-his-cult-lies-he-told-and-occult) - interview with Richard Noll (1997)
 
 ## Film, music & games

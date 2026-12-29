@@ -14,16 +14,16 @@ draft: false
 - Sekiro
 - Wargame: Red Dragon
 - Witcher 3
-- Metal Gear Solid 5
+- Metal Gear Solid V
 
 ## Childhood
 - PC
     - Warcraft 3
     - Age of Mythology
-    - Counter Strike 1.6
+    - Counter-Strike 1.6
     - Rome: Total War
     - Europa Universalis 3
-    - 1944 Battle of the Bulge
+    - 1944: Battle of the Bulge
     - World in Conflict
     - Cataclysm: DDA
     - Need for Speed: Underground 2
@@ -41,7 +41,7 @@ draft: false
     - Call of Duty 2
     - GTA: San Andreas
     - MechAssault 2
-- Playstation
+- PlayStation
     - Tekken 3
 
 ![](/images/halo_ce1.jpg)

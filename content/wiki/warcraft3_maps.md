@@ -16,9 +16,9 @@ draft: false
 - Castle Fight
 - Island Defense
 - Darwin's Island
-- Battle mages
+- Battle Mages
 - Doodad Christmas
-- Battle tanks
+- Battle Tanks
 - Battleships Crossfire
 - Fight of Characters
 - Ice Escape

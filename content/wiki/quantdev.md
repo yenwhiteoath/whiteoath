@@ -16,7 +16,7 @@ draft: false
 - [The Accidental HFT Firm](/library/accidental_hft.txt)
 - [IAMA 100% automated independent retail trader. I trade around 800k to 1.5 million shares a day and make 2cents/trade on average. AMAA](https://www.reddit.com/r/IAmA/comments/9s9d7/iama_100_automated_independent_retail_trader_i/)
 - [How I made $500k with machine learning and HFT](https://jspauld.com/post/35126549635/how-i-made-500k-with-machine-learning-and-hft)
-- [What quant funds actually do - TL;DR: no, it isn't Technical Analysis](https://www.reddit.com/r/wallstreetbets/comments/kcs4xy/what_quant_funds_actually_do_tldr_no_it_isnt/?xpromo_edp=enabled)
+- [What quant funds actually do - TL;DR: no, it isn't Technical Analysis](https://www.reddit.com/r/wallstreetbets/comments/kcs4xy/what_quant_funds_actually_do_tldr_no_it_isnt/)
 - [Numerai](https://numerai.fund/)
 - [nuclearphynance](https://www.nuclearphynance.com/default.aspx)
   - [espressolover collected posts](/library/espressolover.txt)

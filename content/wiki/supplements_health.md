@@ -7,7 +7,7 @@ draft: false
 ---
 
 ## Magnesium
-- [Effects of magnesium supplementation on testosterone levels ](https://pubmed.ncbi.nlm.nih.gov/20352370/)
+- [Effects of magnesium supplementation on testosterone levels](https://pubmed.ncbi.nlm.nih.gov/20352370/)
 - [Magnesium Status and Stress: The Vicious Circle Concept Revisited](https://www.mdpi.com/2072-6643/12/12/3672)
 - [Effect of magnesium supplementation on blood pressure: a meta-analysis](https://www.nature.com/articles/ejcn20124)
 - [Role of magnesium supplementation in the treatment of depression: A randomized clinical trial](https://pubmed.ncbi.nlm.nih.gov/28654669/)
@@ -17,7 +17,7 @@ draft: false
 ## L-theanine
 - [Inhibiting effects of theanine on caffeine stimulation evaluated by EEG in the rat](https://pubmed.ncbi.nlm.nih.gov/10737183/)
   - "...Next, the stimulatory effects of caffeine were inhibited by an i.v. administration of theanine at a level higher than 5 micromol/kg (0.781 [sic, 0.871] mg/kg) b.w., and the results suggested that theanine has an antagonistic effect on caffeine's stimulatory action at an almost equivalent molar concentration."
-- [Preventive effect of theanine intake on stress-induced impairments of hippocamapal long-term potentiation and recognition memory](https://www.sciencedirect.com/science/article/abs/pii/S0361923013000397)
+- [Preventive effect of theanine intake on stress-induced impairments of hippocampal long-term potentiation and recognition memory](https://www.sciencedirect.com/science/article/abs/pii/S0361923013000397)
 - [Protective effect of l-theanine on chronic restraint stress-induced cognitive impairments in mice](https://www.sciencedirect.com/science/article/abs/pii/S0006899313001856)
 - [Anti-Stress, Behavioural and Magnetoencephalography Effects of an L-Theanine-Based Nutrient Drink](https://pubmed.ncbi.nlm.nih.gov/26797633/)
 - [Effects of chronic l-theanine administration in patients with major depressive disorder: an open-label study](https://pubmed.ncbi.nlm.nih.gov/27396868/)
@@ -28,11 +28,16 @@ draft: false
 
 
 ## Sunlight
-- [Effect of continuous light on spermatogenesis and testicular steroidogenesis in rats: possible involvement of alpha 2u-globulin](https://www.semanticscholar.org/paper/Effect-of-continuous-light-on-spermatogenesis-and-Biswas-Biswas/cc687eb47426ebc08ac0600ad149af1f6d93e91c?p2df)
+- [Avoidance of sun exposure as a risk factor for major causes of death: a competing risk analysis of the Melanoma in Southern Sweden cohort](https://pubmed.ncbi.nlm.nih.gov/26992108/)
+  - 20-year prospective cohort of 29,518 Swedish women: active sun exposure was associated with lower cardiovascular and non-cancer mortality, with sun avoidance carrying a mortality risk comparable in magnitude to smoking (0.6–2.1 years shorter life expectancy).
+- [UVA irradiation of human skin vasodilates arterial vasculature and lowers blood pressure independently of nitric oxide synthase](https://pubmed.ncbi.nlm.nih.gov/24445737/)
+  - Demonstrates a vitamin-D-independent cardiovascular mechanism: UVA light mobilizes pre-formed dermal nitric oxide stores into systemic circulation, causing vasodilation and lowering blood pressure in humans.
+- [Time spent in outdoor light is associated with mood, sleep, and circadian rhythm-related outcomes: A cross-sectional and longitudinal study in over 400,000 UK Biobank participants](https://pubmed.ncbi.nlm.nih.gov/34488088/)
+  - Each additional hour of daytime outdoor light was associated with lower odds of major depressive disorder, less anhedonia and insomnia, earlier chronotype, and better sleep.
+- [Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/26372583/)
+  - 3-year cluster RCT (n = 1,903) showing that adding just 40 minutes of daily outdoor time at school significantly reduced myopia incidence.
 - [Sunshine-exposure variation of human striatal dopamine D2/D3 receptor availability in healthy volunteers](https://www.sciencedirect.com/science/article/abs/pii/S0278584610003659?via%3Dihub)
 - [Lack of interest in sex successfully treated by exposure to bright light](https://www.sciencedaily.com/releases/2016/09/160918214443.htm)
-- [Endocannabinoids produced in photoreceptor cells in response to light activate Drosophila TRP channels](https://www.science.org/doi/10.1126/scisignal.abl6179)
-  - Light exposure of photoreceptors stimulates signaling cascade that induces phospholipase C NORPA to generate lipids that stimulate Ca2+ influx via cation channels TRP & TRPL. Sokabe et al. identified endocannabinoids produced in response to light that activated TRP & TRPL.
 - [View through a window may influence recovery from surgery](https://pubmed.ncbi.nlm.nih.gov/6143402/)
 - [The Role of Gene Encoding Variation of DRD4 in the Relationship between Inattention and Seasonal Daylight](https://www.biorxiv.org/content/10.1101/825083v1)
 

@@ -1,5 +1,5 @@
 ---
-title: Wittgenstein and Buddhism 
+title: Wittgenstein and Buddhism
 date: 2026-01-18
 tags: ['dharma']
 draft: false

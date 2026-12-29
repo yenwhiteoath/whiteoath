@@ -10,7 +10,7 @@ draft: false
 - [A Complete Guide to LLVM for Programming Language Creators](https://mukulrathi.com/create-your-own-programming-language/llvm-ir-cpp-api-tutorial/)
 - [A Gentle Introduction to LLVM IR](https://mcyoung.xyz/2023/08/01/llvm-ir/)
 - [Learning LLVM (Part-1) - Writing a simple LLVM pass](https://sh4dy.com/2024/06/29/learning_llvm_01/)
-- [A tour of the LLVM backend](https://artagnon.com/computing/compilers/backend) 
+- [A tour of the LLVM backend](https://artagnon.com/computing/compilers/backend)
 - [Everything You Never Wanted To Know About Linker Script](https://mcyoung.xyz/2021/06/01/linker-script/)
 - [Compiler Optimizations Are Hard Because They Forget](https://faultlore.com/blah/oops-that-was-important/)
 - [Implementing a Toy Optimizer](https://pypy.org/posts/2022/07/toy-optimizer.html)

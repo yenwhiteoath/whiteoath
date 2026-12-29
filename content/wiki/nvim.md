@@ -24,7 +24,7 @@ Extra tools used by the config:
 ## Setup
    1. Install Neovim and the tools above
    2. [See how to migrate from vim/use the config file](https://neovim.io/doc/user/nvim.html#nvim-from-vim)
-   3. Copy the config files below (on Windows, `init.vim` goes in `%LOCALAPPDATA%\nvim\`)
+   3. Copy the config files below (on Windows, `init.vim` goes in `%LOCALAPPDATA%\nvim\` and `.vimrc` in `%USERPROFILE%\.vimrc`)
    4. Run `:PlugInstall`, then `:TSInstall python lua vim vimdoc markdown`
    5. [Learn how to use it efficiently](https://missing.csail.mit.edu/2020/editors/)
 
@@ -36,7 +36,9 @@ Neovim-only settings and plugins. Shared settings live in `~/.vimrc` so plain Vi
 
     set runtimepath^=~/.vim runtimepath+=~/.vim/after
     let &packpath = &runtimepath
-    source ~/.vimrc
+    if filereadable(expand('~/.vimrc'))
+        source ~/.vimrc
+    endif
 
     " Plugin Section
     call plug#begin("~/.vim/plugged")
@@ -69,6 +71,7 @@ Neovim-only settings and plugins. Shared settings live in `~/.vimrc` so plain Vi
     " colorscheme rose-pine
     " colorscheme gruvbox
     set undofile
+    set completeopt=menuone,noselect,popup
 
     nnoremap <leader>ff <cmd>FzfLua files<cr>
     nnoremap <leader>fg <cmd>FzfLua live_grep<cr>

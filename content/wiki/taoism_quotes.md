@@ -5,10 +5,9 @@ tags: ['dharma']
 toc: true
 draft: false
 ---
-## Taoism - Quotes
 From `Thomas Cleary - The Taoism Reader`
 
-### Huai-nan-tzu
+## Huai-nan-tzu
 > Outwardly go along with the flow, while inwardly keeping
 your true nature. Then your eyes and ears will not be
 dazzled, your thoughts will not be confused, while the spirit
@@ -38,16 +37,16 @@ the circulation and energy.
 belongs to earth: when the vital spirit goes home and the
 physical body returns to its origin, where then is the self?
 
-### Sayings of Ancestor Lu
+## Sayings of Ancestor Lu
 
-Vitality
+### Vitality
 > In heaven, vitality is the Milky Way, it is the light of the
 sun, moon, and stars, it is rain and dew, sleet and hail, snow
 and frost. On earth it is water, streams, rivers, oceans,
 springs, wells, ponds, and marshes. In people it is vitality,
 the root of essence and life, the body of blood and flesh.
 
-Energy
+### Energy
 > In heaven, energy is substance and form, yin and yang, the
 movement of the sun, moon, and stars, the processes of
 waxing and waning; it is clouds, mist, fog, and moisture; it
@@ -60,7 +59,7 @@ humans it is energy, physical movement, activity, speech,
 and perception; it is use of the body, the gateway of death
 and life.
 
-Spirit
+### Spirit
 > In heaven, spirit is the pivot, the true director, the silent
 mover; it is the essence of the sun, moon, and stars; it is the
 wind blowing, thunder pealing; it is compassion and dignity;
@@ -74,7 +73,7 @@ knowledge and capacity; it is the government of vitality and
 energy, awareness and understanding; it is the basis of the
 physical shell, the foundation of the life span.
 
-Dissipation
+### Dissipation
 > The human body is only vitality, energy, and spirit. If you do
 not care about your vitality and waste it arbitrarily, that is
 like putting water into a leaking cup; it will not fill the cup,
@@ -87,12 +86,12 @@ spirit and dissipate it arbitrarily, that is like placing a lone
 lamp in the wind, letting it be blown by the wind,
 uncovered, so that it goes out.
 
-Consciousness of the Future
+### Consciousness of the Future
 > Before situations have been experienced, before matters
 arise, you should make your mind clear and calm. Clarity
 and calm are roots of the Way, but it can happen that you
-may for no reason get caught up in all sorts of before-the-
-fact considerations, assailed by a hundred thoughts; then
+may for no reason get caught up in all sorts of before-the-fact
+considerations, assailed by a hundred thoughts; then
 when you go through situations, dealing with people and
 events, they turn out differently than you thought, and so
 you try to make your thoughts fit them. This depletes the
@@ -103,7 +102,7 @@ consciousness can hardly learn the Way. The way to get rid
 of this consciousness is to forget objects, dismiss
 concerns, and clear the mind so that it is like space.
 
-Sectarianism
+### Sectarianism
 > All those obstructed by the three obstacles of reification,
 nothingness, and emptiness are unable to reconcile the
 three teachings of Confucianism, Taoism, and Buddhism.
@@ -116,7 +115,7 @@ one, even though the doctrines may be different. Their
 perception is divisive because they are obstructed by their
 principles.
 
-Integration
+### Integration
 > The obstacle of reification leads to delusion, which makes
 it hard to wake up. The obstacle of nothingness leads to
 withering, in which there is no realism. The obstacle of
@@ -128,7 +127,7 @@ integration. It is only because of succumbing to the
 obstacle of principle that no one knows this. So students of
 the Way should be careful.
 
-The True Eternal Tao
+### The True Eternal Tao
 > Whenever I see those whom the vulgar call devotees of the
 Tao, I find that all of them seek to be taken in by spirits and
 immortals, or they seek lasting life and preservation of
@@ -137,7 +136,7 @@ When it comes to the great Tao of true eternity, pure and
 open, tranquil and dispassionate, there are few who are
 interested in it.
 
-Restoring the Mind
+### Restoring the Mind
 > To restore the mind to its unfragmented origin, sit quietly
 and meditate. First count the breaths, then tune the breath
 until it is imperceptible. Sense the body as like the
@@ -146,7 +145,7 @@ Those who can regain their composure after a mountain
 crumbles before them are second best; not even being
 startled is expertise.
 
-States
+### States
 > As for the states experienced through the exercise of
 quiescence, first there is dullness, oblivion, and random
 thought. Then there is lightness and freshness. Later it is
@@ -154,8 +153,8 @@ like being inside curtains of gold mesh. Finally it is like
 returning to life from death, a clear breeze under the bright
 moon coming and going, the scenery unobstructed.
 
-Not Hearing
+### Not Hearing
 > As for the exercise of sitting until one does not hear, at the
 extreme of quiet stillness, the mind is not drawn into
 movement by the ears. One hears only sound, not tone. This
-is not hearing
+is not hearing.
